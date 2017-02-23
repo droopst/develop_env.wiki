@@ -1,6 +1,4 @@
-##Postgresql
-
-###ターミナルから接続  
+##ターミナルから接続  
 $ psql -d postgres  
 
 ####オプション
